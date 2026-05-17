@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vaidya Family · Europe 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --cream:#F8F4EE;--warm:#FEFCF9;--ink:#1C1A17;--ink-l:#4A4640;--ink-m:#8C8680;
+  --gold:#C49A3C;--gold-l:#F5E9CC;--gold-p:#FDF8EE;
+  --teal:#2A7B6F;--teal-l:#E0F0EE;
+  --rose:#B5524A;--rose-l:#F5E8E7;
+  --blue:#2D5FA6;--blue-l:#E5EDF8;
+  --purple:#6B4FA0;--purple-l:#EDE8F8;
+  --border:rgba(28,26,23,.1);--border-s:rgba(28,26,23,.2);
+  --shadow:0 2px 20px rgba(28,26,23,.07);--r:12px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;font-weight:400;line-height:1.6;min-height:100vh}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:100;background:var(--warm);border-bottom:1px solid var(--border);padding:0 .5rem;display:flex;align-items:center;gap:.25rem;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+.nb{white-space:nowrap;background:none;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:12.5px;font-weight:500;color:var(--ink-m);padding:13px 9px;border-bottom:2px solid transparent;transition:all .2s}
+.nb.active,.nb:hover{color:var(--gold);border-bottom-color:var(--gold)}
+
+/* HERO */
+.hero{background:var(--ink);color:#fff;padding:2.5rem 1.5rem 2rem;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/svg%3E")}
+.hero-ey{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:.6rem;font-weight:500}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,7vw,3rem);font-weight:700;line-height:1.1;margin-bottom:.4rem}
+.hero-sub{font-size:13px;color:rgba(255,255,255,.55);margin-bottom:1.2rem}
+.hero-flags{font-size:1.6rem;letter-spacing:6px;margin-bottom:1.2rem}
+.cd-banner{background:var(--gold);color:#2A1F00;border-radius:12px;padding:.65rem 1.25rem;margin:0 auto 1.25rem;display:inline-block;max-width:340px}
+.cd-eyebrow{font-size:10px;letter-spacing:2px;text-transform:uppercase;font-weight:500;opacity:.65;margin-bottom:2px}
+.cd-row{display:flex;align-items:baseline;justify-content:center;gap:4px}
+.cd-num{font-family:'Playfair Display',serif;font-size:2.5rem;font-weight:700;line-height:1}
+.cd-unit{font-size:13px;font-weight:500}
+.cd-sm{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:600;margin-left:6px}
+.cd-sm-u{font-size:11px}
+.cd-sub{font-size:10px;opacity:.55;margin-top:2px}
+.hero-stats{display:flex;justify-content:center;gap:1.75rem;flex-wrap:wrap}
+.hs{text-align:center}
+.hs-n{display:block;font-family:'Playfair Display',serif;font-size:1.7rem;font-weight:600;color:var(--gold)}
+.hs-l{font-size:10px;color:rgba(255,255,255,.45);letter-spacing:1px;text-transform:uppercase}
+
+/* SECTIONS */
+section{display:none;padding:1.25rem .9rem 4rem;max-width:700px;margin:0 auto}
+section.active{display:block}
+.sec-title{font-family:'Playfair Display',serif;font-size:1.35rem;font-weight:600;margin-bottom:1.1rem;color:var(--ink);border-bottom:1px solid var(--border);padding-bottom:.65rem}
+.sec-title-sm{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:600;margin:1.5rem 0 .75rem;color:var(--ink)}
+
+/* CARD */
+.card{background:var(--warm);border:1px solid var(--border);border-radius:var(--r);padding:1.1rem 1.15rem;margin-bottom:.9rem;box-shadow:var(--shadow)}
+.card-title{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:600;color:var(--ink)}
+.card-sub{font-size:11px;color:var(--ink-m);margin-top:2px}
+.ch{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:.65rem}
+
+/* BADGES */
+.badge{display:inline-block;font-size:9.5px;font-weight:500;letter-spacing:.5px;text-transform:uppercase;padding:3px 7px;border-radius:20px}
+.bg{background:var(--gold-l);color:#7A5C1C}
+.bt{background:var(--teal-l);color:#1A5048}
+.br{background:var(--rose-l);color:#7A2E28}
+.bb{background:var(--blue-l);color:#1A3D6E}
+.bp{background:var(--purple-l);color:#3D2875}
+
+/* INFO ROWS */
+.ir{display:flex;gap:.4rem;font-size:12.5px;color:var(--ink-l);margin-bottom:.35rem;align-items:flex-start}
+.il{color:var(--ink-m);min-width:78px;flex-shrink:0;font-size:12px}
+.iv{color:var(--ink);font-weight:500}
+.divider{height:1px;background:var(--border);margin:.75rem 0}
+
+/* FLIGHT */
+.frt{display:flex;align-items:center;gap:.65rem;margin-bottom:.75rem}
+.apt{text-align:center}
+.apc{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700}
+.apt-t{font-size:10px;color:var(--ink-m)}
+.fl{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px}
+.fl-d{font-size:9.5px;color:var(--ink-m);letter-spacing:.5px}
+.fl-b{width:100%;height:1px;background:var(--border-s);position:relative}
+.fl-b::before,.fl-b::after{content:'';position:absolute;top:50%;transform:translateY(-50%);width:5px;height:5px;border-radius:50%;background:var(--gold)}
+.fl-b::before{left:0}.fl-b::after{right:0}
+.fl-n{font-size:10px;color:var(--ink-m)}
+
+/* TRAIN */
+.ts{background:var(--cream);border-radius:8px;padding:.75rem;margin-bottom:.5rem}
+.trl{display:flex;align-items:center;gap:.4rem;margin-bottom:.3rem}
+.tc{font-weight:500;font-size:12.5px}
+.ta{color:var(--gold);font-size:15px}
+.tm{font-size:11px;color:var(--ink-m)}
+.sg{display:grid;grid-template-columns:repeat(2,1fr);gap:3px;margin-top:.4rem}
+.sc{background:var(--gold-p);border:1px solid var(--gold-l);border-radius:5px;padding:3px 7px;font-size:10.5px;color:#7A5C1C}
+
+/* HOTEL */
+.hr{display:flex;align-items:flex-start;gap:.65rem;margin-bottom:.6rem}
+.hn{background:var(--ink);color:var(--gold);border-radius:8px;padding:5px 9px;font-family:'Playfair Display',serif;font-size:1rem;font-weight:600;min-width:48px;text-align:center;flex-shrink:0}
+.hn small{display:block;font-family:'DM Sans',sans-serif;font-size:8.5px;color:rgba(255,255,255,.45);font-weight:400;letter-spacing:1px;text-transform:uppercase}
+.hni{}.hname{font-weight:500;font-size:13.5px;color:var(--ink)}
+.hadr{font-size:11.5px;color:var(--ink-m);margin-top:2px}
+.hnote{font-size:11px;color:var(--teal);margin-top:2px}
+
+/* DAY CARDS */
+.dc{background:var(--warm);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;margin-bottom:.9rem;box-shadow:var(--shadow)}
+.dh{background:var(--ink);color:#fff;padding:.75rem 1.1rem;display:flex;align-items:center;justify-content:space-between}
+.dn{font-family:'Playfair Display',serif;font-size:.8rem;font-weight:400;color:rgba(255,255,255,.45)}
+.dd{font-family:'Playfair Display',serif;font-size:1rem;font-weight:600}
+.dl{font-size:11px;color:var(--gold)}
+.db{padding:.9rem 1.1rem}
+.da{display:flex;gap:.65rem;margin-bottom:.55rem;align-items:flex-start}
+.adot{width:7px;height:7px;border-radius:50%;background:var(--gold);margin-top:6px;flex-shrink:0}
+.adot.teal{background:var(--teal)}
+.adot.rose{background:var(--rose)}
+.at{font-size:13px;color:var(--ink-l)}
+.at strong{color:var(--ink);font-weight:500}
+.at em{color:var(--ink-m);font-style:italic}
+.at .warn{color:var(--rose);font-weight:500}
+.tip-inline{background:var(--gold-p);border-left:3px solid var(--gold);border-radius:0 6px 6px 0;padding:.5rem .75rem;margin:.4rem 0;font-size:12px;color:var(--ink-l)}
+.tip-inline strong{color:var(--ink)}
+
+/* TIPS TAB */
+.tip-card{background:var(--warm);border:1px solid var(--border);border-left:3px solid var(--gold);border-radius:var(--r);padding:.9rem 1.1rem;margin-bottom:.85rem}
+.tip-title{font-weight:500;font-size:13.5px;color:var(--ink);margin-bottom:.45rem;display:flex;align-items:center;gap:.35rem}
+.tip-list{padding-left:1rem}
+.tip-list li{font-size:12.5px;color:var(--ink-l);margin-bottom:3px}
+.tip-list li strong{color:var(--ink);font-weight:500}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.65rem;margin-bottom:.85rem}
+.cc{background:var(--warm);border:1px solid var(--border);border-radius:10px;padding:.85rem;text-align:center}
+.cs{font-family:'Playfair Display',serif;font-size:1.7rem;color:var(--gold);display:block;margin-bottom:3px}
+.cn{font-size:12px;font-weight:500;color:var(--ink)}
+.cu{font-size:11px;color:var(--ink-m);margin-top:2px}
+
+/* TODO */
+.ti{display:flex;align-items:center;gap:.65rem;background:var(--warm);border:1px solid var(--border);border-radius:8px;padding:.75rem .9rem;margin-bottom:.5rem;cursor:pointer;transition:all .2s}
+.ti:hover{border-color:var(--gold)}
+.tck{width:20px;height:20px;border-radius:50%;border:2px solid var(--border-s);flex-shrink:0;transition:all .2s;display:flex;align-items:center;justify-content:center;font-size:10px}
+.ti.done .tck{background:var(--teal);border-color:var(--teal);color:#fff}
+.ti.done .tt{text-decoration:line-through;color:var(--ink-m)}
+.tt{font-size:13px;color:var(--ink);flex:1}
+.tam{font-size:11px;color:var(--ink-m);background:var(--cream);padding:2px 7px;border-radius:20px;white-space:nowrap}
+
+/* EMERGENCY */
+.ec{background:var(--warm);border:1px solid var(--border);border-radius:var(--r);padding:.9rem 1.1rem;margin-bottom:.75rem}
+.et{font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:1px;color:var(--ink-m);margin-bottom:.45rem}
+.ei{display:flex;justify-content:space-between;font-size:12.5px;margin-bottom:.25rem;gap:.5rem}
+.eil{color:var(--ink-l);flex:1}
+.eiv{font-weight:500;color:var(--ink);text-align:right}
+
+/* CULTURAL PRIMER */
+.primer-part{background:var(--warm);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;margin-bottom:1rem;box-shadow:var(--shadow)}
+.pp-header{padding:.85rem 1.1rem;display:flex;align-items:center;justify-content:space-between;cursor:pointer;user-select:none}
+.pp-header:hover{background:rgba(196,154,60,.05)}
+.pp-flag{font-size:1.2rem;margin-right:.5rem}
+.pp-title{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:600;color:var(--ink)}
+.pp-sub{font-size:11px;color:var(--ink-m);margin-top:1px}
+.pp-arrow{font-size:18px;color:var(--ink-m);transition:transform .25s;flex-shrink:0}
+.pp-arrow.open{transform:rotate(90deg)}
+.pp-body{display:none;padding:0 1.1rem 1rem;border-top:1px solid var(--border)}
+.pp-body.open{display:block}
+.primer-section{margin-top:.85rem}
+.primer-section h4{font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:1px;color:var(--gold);margin-bottom:.4rem}
+.primer-section p{font-size:12.5px;color:var(--ink-l);margin-bottom:.5rem;line-height:1.65}
+.primer-section p strong{color:var(--ink);font-weight:500}
+.factbox{background:var(--cream);border-radius:8px;padding:.65rem .85rem;margin:.5rem 0}
+.factbox-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.25rem}
+.fb-item{font-size:11.5px;color:var(--ink-l)}
+.fb-item strong{color:var(--ink);font-weight:500;display:block}
+.did-you-know{background:var(--teal-l);border-left:3px solid var(--teal);border-radius:0 8px 8px 0;padding:.6rem .85rem;margin:.6rem 0;font-size:12px;color:#1A5048}
+.did-you-know strong{font-weight:500}
+.peak-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin:.5rem 0}
+.peak-card{background:var(--blue-l);border-radius:8px;padding:.6rem;text-align:center}
+.peak-card .pk-name{font-family:'Playfair Display',serif;font-size:.9rem;font-weight:600;color:#1A3D6E}
+.peak-card .pk-alt{font-size:11px;color:var(--blue);margin:.2rem 0}
+.peak-card .pk-note{font-size:10px;color:#1A3D6E;opacity:.75}
+.phrase-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.3rem}
+.phrase-item{font-size:11.5px;color:var(--ink-l);padding:.2rem 0}
+.phrase-item em{color:var(--gold);font-style:normal;font-weight:500;font-size:11px}
+.food-chip{display:inline-block;background:var(--gold-p);border:1px solid var(--gold-l);border-radius:20px;padding:3px 10px;font-size:11px;color:#7A5C1C;margin:2px 2px 2px 0}
+.etiq-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.5rem;margin:.4rem 0}
+.etiq-item{background:var(--cream);border-radius:7px;padding:.5rem .65rem}
+.etiq-item strong{font-size:11px;font-weight:500;color:var(--ink-m);text-transform:uppercase;letter-spacing:.5px;display:block;margin-bottom:2px}
+.etiq-item span{font-size:11.5px;color:var(--ink-l)}
+.wildlife-item{display:flex;gap:.5rem;font-size:12px;color:var(--ink-l);margin-bottom:.3rem;align-items:flex-start}
+.wildlife-name{font-weight:500;color:var(--ink);min-width:80px;flex-shrink:0}
+.quote-block{font-family:'Playfair Display',serif;font-style:italic;font-size:13px;color:var(--ink-m);border-left:3px solid var(--gold);padding:.5rem .85rem;margin:.75rem 0}
+
+/* QUICK REF TABLE */
+.qrt{width:100%;border-collapse:collapse;font-size:12px;margin-top:.5rem}
+.qrt th{background:var(--ink);color:#fff;padding:7px 8px;text-align:left;font-weight:500;font-size:11px;letter-spacing:.3px}
+.qrt td{padding:6px 8px;border-bottom:1px solid var(--border);color:var(--ink-l);vertical-align:top}
+.qrt tr:last-child td{border-bottom:none}
+.qrt tr:nth-child(even) td{background:var(--cream)}
+
+@media(max-width:480px){
+  .hero{padding:2rem .9rem 1.5rem}
+  .hero-stats{gap:1.25rem}
+  section{padding:1rem .75rem 4rem}
+  .sg{grid-template-columns:1fr}
+  .peak-grid{grid-template-columns:1fr}
+  .phrase-grid{grid-template-columns:1fr}
+  .factbox-grid{grid-template-columns:1fr}
+  .etiq-grid{grid-template-columns:1fr}
+}
+@media print{nav{position:static}section{display:block!important}}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-ey">Vaidya Family · June 2026</div>
+  <h1>Italy · Switzerland<br>Austria · Italy</h1>
+  <div class="hero-sub">Jun 18 – Jun 29 &nbsp;·&nbsp; 12 nights · Family of 4</div>
+  <div class="hero-flags">🇮🇹 🇨🇭 🇦🇹</div>
+  <div class="cd-banner">
+    <div class="cd-eyebrow">Departing in</div>
+    <div class="cd-row">
+      <span id="cd-days" class="cd-num">--</span><span class="cd-unit">days</span>
+      <span id="cd-hrs" class="cd-sm">--</span><span class="cd-sm-u">hrs</span>
+      <span id="cd-min" class="cd-sm">--</span><span class="cd-sm-u">min</span>
+    </div>
+    <div class="cd-sub" id="cd-sub">Jun 18 · CLE 14:40</div>
+  </div>
+  <div class="hero-stats">
+    <div class="hs"><span class="hs-n">12</span><span class="hs-l">Nights</span></div>
+    <div class="hs"><span class="hs-n">4</span><span class="hs-l">Travelers</span></div>
+    <div class="hs"><span class="hs-n">7</span><span class="hs-l">Cities</span></div>
+    <div class="hs"><span class="hs-n">3</span><span class="hs-l">Countries</span></div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <button class="nb active" onclick="show('itin',this)">📅 Itinerary</button>
+  <button class="nb" onclick="show('flights',this)">✈️ Flights</button>
+  <button class="nb" onclick="show('trains',this)">🚄 Trains</button>
+  <button class="nb" onclick="show('hotels',this)">🏨 Hotels</button>
+  <button class="nb" onclick="show('todo',this)">☑️ To-Do</button>
+  <button class="nb" onclick="show('tips',this)">💡 Tips</button>
+  <button class="nb" onclick="show('primer',this)">📖 Culture</button>
+  <button class="nb" onclick="show('sos',this)">🆘 Essentials</button>
+</nav>
+
+<!-- ═══════════════════════════════════════════
+     ITINERARY
+══════════════════════════════════════════════ -->
+<section id="itin" class="active">
+<div class="sec-title">Day by Day</div>
+
+<div class="dc">
+  <div class="dh"><div><div class="dn">Day 1</div><div class="dd">Thu, Jun 18</div></div><div class="dl">Cleveland → Montreal → Milan</div></div>
+  <div class="db">
+    <div class="da"><div class="adot"></div><div class="at"><strong>11:30 AM</strong> Depart for CLE Hopkins — allow 30 min from Perrysburg</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>14:40</strong> CLE → YUL (AC8648, Embraer E175, 1h 45m) · Arrive 16:25</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>~4 hr layover YUL</strong> — eat a proper dinner at the airport (Mandy's or food court), don't rely on flight meal</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>20:45</strong> YUL → MXP (AC894, A330-300) · Meal + Breakfast served · Set watches to Milan time (UTC+2)</div></div>
+    <div class="tip-inline">Neck pillow + eye mask essential. Stay awake until 9 PM Milan time tomorrow — powers through jet lag.</div>
+  </div>
+</div>
+
+<div class="dc">
+  <div class="dh"><div><div class="dn">Day 2</div><div class="dd">Fri, Jun 19</div></div><div class="dl">Milan — Arrival Day</div></div>
+  <div class="db">
+    <div class="da"><div class="adot"></div><div class="at"><strong>10:20 AM</strong> Land Malpensa T1 · Passport control (non-EU) · Collect bags</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>11:00 AM</strong> Malpensa Express → Centrale (~52 min, every 30 min, ~€13/adult). Buy Trenord app or kiosk. <span class="warn">Validate yellow machine before boarding.</span></div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>12:00 PM</strong> Check in Suite Vitruvio 43 (700ft from Centrale) · Drop bags, freshen up</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>1:30 PM</strong> Lunch — Luini Panzerotti, Via Santa Radegonda 16 (famous fried pastry, queue moves fast)</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>2:30 PM</strong> Duomo di Milano — exterior free · Rooftop <strong>~€13–15, book online</strong> to skip queue · 1 hr</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>3:30 PM</strong> Galleria Vittorio Emanuele II — spin the bull · Espresso at Camparino</div></div>
+    <div class="da"><div class="adot rose"></div><div class="at"><strong>4:30 PM REST</strong> — back to hotel. Non-negotiable after overnight flight.</div></div>
+    <div class="da"><div class="adot teal"></div><div class="at"><strong>7:00 PM</strong> Dinner — Pizzeria Spontini, Via Spontini 4 · Classic Milanese thick-slice pizza</div></div>
+    <div class="tip-inline"><strong>⚠ Tomorrow:</strong> Como train by 9 AM. Set alarm for 7:30 AM. Bags zipped near Duomo — pickpockets.</div>
+  </div>
+</div>
+
+<div class="dc">
+  <div class="dh"><div><div class="dn">Day 3</div><div class="dd">Sat, Jun 20</div></div><div class="dl">Bellano · Varenna · Bellagio</div></div>
+  <div class="db">
+    <div class="da"><div class="adot"></div><div class="at"><strong>8:00 AM</strong> Breakfast and checkout · leave by 8:30 AM</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>9:00 AM</strong> Train Centrale → Bellano-Tartavalle (~1h 10m, ~€7/adult, Trenord app) · <em>Sit RIGHT side for lake views last 20 min</em></div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>10:15 AM</strong> Check in house poppa · Meet host Sissi (5 min walk from station) · Drop bags</div></div>
+    <div class="da"><div class="adot rose"></div><div class="at"><strong>Go EARLY — before 11 AM</strong> to beat Lake Como crowds</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>11:00 AM</strong> Train Bellano → Varenna-Esino (1 stop, 5 min, ~€2–3) · Then <strong>10 min steep walk DOWN</strong> to village harbour</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>11:30 AM</strong> Ferry Varenna → Bellagio (~€5/person, 15 min) · <em>Spectacular crossing</em></div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>12:30 PM</strong> Lunch in Bellagio — Ristorante Silvio (Via Carcano 12), family-run, excellent lake fish</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>2:00 PM</strong> Villa Melzi gardens (~€8/adult) · Lakefront · Narrow stepped salite alleys</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>4:30 PM</strong> Ferry back · Train Varenna → Bellano (5 min)</div></div>
+    <div class="da"><div class="adot teal"></div><div class="at"><strong>7:30 PM</strong> Dinner Bellano — ask Sissi for local restaurant recommendations</div></div>
+  </div>
+</div>
+
+<div class="dc">
+  <div class="dh"><div><div class="dn">Day 4</div><div class="dd">Sun, Jun 21</div></div><div class="dl">Lucerne — Arrival</div></div>
+  <div class="db">
+    <div class="da"><div class="adot"></div><div class="at"><strong>8:00 AM</strong> Breakfast and checkout Bellano · Station by 8:45 AM</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>9:00 AM</strong> Train Bellano → Lucerne via Lugano and Bellinzona (~4 hrs) · Cross into Switzerland via Gotthard Alpine corridor — spectacular · <em>Book SBB.ch in advance</em></div></div>
+    <div class="da"><div class="adot rose"></div><div class="at"><strong>Currency changes to CHF</strong> at Swiss border. Cards everywhere, but carry 50–100 CHF cash.</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>1:00 PM</strong> Arrive Luzern HB · Station right on the lake — beautiful arrival</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>1:30 PM</strong> Check in Sonnenrain 17 (15 min walk uphill or short taxi)</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>3:00 PM</strong> Chapel Bridge (Kapellbrücke) — Europe's oldest covered wooden bridge, 1333 · Free</div></div>
+    <div class="da"><div class="adot"></div><div class="at">Old Town wander — Kornmarkt, Hirschenplatz painted buildings, medieval walls</div></div>
+    <div class="da"><div class="adot teal"></div><div class="at"><strong>7:30 PM</strong> Wirtshaus Galliker — traditional Swiss, rösti and fondue</div></div>
+    <div class="tip-inline">Buy breakfast supplies at Migros tonight (opens 8 AM tomorrow). Swiss Travel Pass starts today!</div>
+  </div>
+</div>
+
+<div class="dc">
+  <div class="dh"><div><div class="dn">Day 5</div><div class="dd">Mon, Jun 22</div></div><div class="dl">Lucerne — Alpine Day</div></div>
+  <div class="db">
+    <div class="da"><div class="adot"></div><div class="at"><strong>8:00 AM</strong> Breakfast at apartment (cook in)</div></div>
+    <div class="da"><div class="adot teal"></div><div class="at"><strong>Mt Rigi (recommended)</strong> — Boat Lucerne → Vitznau (1h 10m) + cogwheel to Rigi Kulm (35 min) · ~65 CHF · Swiss Pass covers · "Queen of Mountains," gentle walks, 360° panoramas, perfect for families</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><em>Alternative — Mt Pilatus:</em> Boat → Alpnachstad + world's steepest cogwheel (48°) · ~72 CHF · More dramatic but demanding. Check meteoswiss.ch night before.</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>9:00 AM</strong> Depart Bahnhofquai pier · Buy at pier</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>12:30 PM</strong> Lunch at summit restaurant (~25–35 CHF/person) · Part of the experience</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>5:30 PM</strong> Return to Lucerne · rest</div></div>
+    <div class="da"><div class="adot teal"></div><div class="at"><strong>7:30 PM</strong> Old Swiss House (Löwenplatz 4) or Zunfthaus zu Pfistern on the river</div></div>
+  </div>
+</div>
+
+<div class="dc">
+  <div class="dh"><div><div class="dn">Day 6</div><div class="dd">Tue, Jun 23</div></div><div class="dl">Wengen — Arrival</div></div>
+  <div class="db">
+    <div class="da"><div class="adot"></div><div class="at"><strong>8:00 AM</strong> Breakfast and pack up Lucerne · checkout by 10 AM</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>10:00 AM</strong> Luzern–Interlaken Express (1h 50m) · <em>Sit RIGHT side for lake views</em> · Reserve seat on SBB.ch (~5 CHF) — worth it in summer</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>12:15 PM</strong> Interlaken Ost → Lauterbrunnen (BOB, 20 min) → cogwheel to Wengen (15 min) · Swiss Pass covers all</div></div>
+    <div class="da"><div class="adot teal"></div><div class="at"><strong>1:00 PM</strong> Arrive Wengen — the view moment. Step off the train. Jungfrau massif stops you cold.</div></div>
+    <div class="da"><div class="adot"></div><div class="at">Wander toward Männlichen for afternoon panoramas · car-free village, very gentle</div></div>
+    <div class="da"><div class="adot rose"></div><div class="at"><strong>Tonight:</strong> Check jungfrau.ch webcam and meteoswiss.ch for tomorrow's forecast. This determines Jungfraujoch vs Männlichen.</div></div>
+    <div class="da"><div class="adot teal"></div><div class="at"><strong>7:00 PM</strong> Dinner — Restaurant Bernerhof or Hotel Silberhorn</div></div>
+    <div class="tip-inline">Coop grocery in Wengen — stock up. Restaurants expensive even by Swiss standards.</div>
+  </div>
+</div>
+
+<div class="dc">
+  <div class="dh"><div><div class="dn">Day 7</div><div class="dd">Wed, Jun 24</div></div><div class="dl">Alps — Jungfraujoch or Männlichen</div></div>
+  <div class="db">
+    <div class="da"><div class="adot"></div><div class="at"><strong>8:00 AM</strong> Breakfast · final weather check on meteoswiss.ch</div></div>
+    <div class="da"><div class="adot teal"></div><div class="at">☀️ <strong>If clear: Jungfraujoch</strong> — Train Wengen → Kleine Scheidegg → Jungfraujoch (~1h 45m each way). 3,454m. Ice palace, Aletsch Glacier. CHF 600–800 family. Book jungfrau.ch. Move slowly — altitude.</div></div>
+    <div class="da"><div class="adot"></div><div class="at">⛅ <strong>If any cloud: Männlichen ridge walk</strong> — Cable car Wengen → Männlichen (~32 CHF return) + 1.5 hr ridge walk → Kleine Scheidegg. Eiger, Mönch, Jungfrau all visible. Easy path. 50% Swiss Pass discount. <em>On a clear day this rivals Jungfraujoch.</em></div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>12:30 PM</strong> Lunch at Kleine Scheidegg — Eiger north face looms directly above</div></div>
+    <div class="da"><div class="adot rose"></div><div class="at"><strong>Tonight:</strong> Pack everything. Set 7:00 AM alarm. Early departure tomorrow for Zürich train.</div></div>
+    <div class="da"><div class="adot teal"></div><div class="at"><strong>7:00 PM</strong> Last dinner Wengen — splurge a little, last night in the Alps</div></div>
+  </div>
+</div>
+
+<div class="dc">
+  <div class="dh"><div><div class="dn">Day 8</div><div class="dd">Thu, Jun 25</div></div><div class="dl">Travel Day → Salzburg</div></div>
+  <div class="db">
+    <div class="da"><div class="adot rose"></div><div class="at"><strong>⚠ Bags packed from last night</strong> — quick breakfast and go</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>8:00 AM</strong> Walk to Wengen station · Cogwheel → Lauterbrunnen (15 min) → Interlaken Ost (20 min) → Zürich HB (~2 hrs). Check exact SBB timetable.</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>~11:00 AM</strong> Arrive Zürich HB · 3.5 hr comfortable buffer. Excellent food at HB — try Hiltl vegetarian (Sihlstrasse 28) or station food court.</div></div>
+    <div class="da"><div class="adot rose"></div><div class="at"><strong>14:25</strong> On platform · Wagon 24 marked on platform screen</div></div>
+    <div class="da"><div class="adot teal"></div><div class="at"><strong>14:32 DEPART</strong> Zürich HB — RJX 13483 · Table seats Wagon 24 · Wi-Fi · Bistro car · 6h 32m</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>21:04</strong> Arrive Salzburg Hbf · Taxi ~€15–20 · 10 min to hotel</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>~21:30</strong> Check in Hotel Turnerwirt · Get free bus passes · Light dinner</div></div>
+    <div class="tip-inline"><strong>⚠ Call hotel if arriving after 9 PM: +43 662 422 080</strong> — reception may close. If Wengen→Zürich delayed, next Zürich–Salzburg runs ~16:xx.</div>
+  </div>
+</div>
+
+<div class="dc">
+  <div class="dh"><div><div class="dn">Day 9</div><div class="dd">Fri, Jun 26</div></div><div class="dl">Salzburg — Full Day</div></div>
+  <div class="db">
+    <div class="da"><div class="adot"></div><div class="at"><strong>8:00 AM</strong> Bus to Old Town (free hotel pass, every 10 min) · Breakfast at Café Tomaselli, Alter Markt 9 — oldest coffee house in Austria, since 1700</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>9:30 AM</strong> Hohensalzburg Fortress — funicular from Festungsgasse (~€13/adult) · 2 hours · Best views in Salzburg · Kids love the battlements</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>11:30 AM</strong> Getreidegasse — Mozart's Birthplace at No.9 (~€12/adult)</div></div>
+    <div class="da"><div class="adot teal"></div><div class="at"><strong>1:00 PM</strong> Lunch — Zum Zirkelwirt (Pfeifergasse 14) for schnitzel in quiet courtyard</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>2:30 PM</strong> Mirabell Gardens — FREE · Sound of Music Do-Re-Mi steps · Great family photos · Fortress backdrop</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>3:30 PM</strong> Salzach River walk · Cross Makartsteg bridge · Views back to fortress</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>4:30 PM</strong> Konditorei Fürst, Brodgasse 13 — original Mozartkugel (silver round tin) · Buy a box for home</div></div>
+    <div class="da"><div class="adot teal"></div><div class="at"><strong>7:30 PM</strong> Special dinner — Zur Weissen Taube (Kaigasse 9) or Stiftskeller St. Peter (oldest restaurant in Europe)</div></div>
+    <div class="tip-inline"><strong>⚠ Checkout 11 AM tomorrow · 10:56 AM train · Pack tonight.</strong></div>
+  </div>
+</div>
+
+<div class="dc">
+  <div class="dh"><div><div class="dn">Day 10</div><div class="dd">Sat, Jun 27</div></div><div class="dl">Salzburg → Innsbruck → Verona</div></div>
+  <div class="db">
+    <div class="da"><div class="adot"></div><div class="at"><strong>8:00 AM</strong> Last Austrian breakfast · Checkout by 10 AM · Bags to station</div></div>
+    <div class="da"><div class="adot rose"></div><div class="at"><strong>10:45 AM</strong> On platform for RJX 19962 · Wagon 33</div></div>
+    <div class="da"><div class="adot teal"></div><div class="at"><strong>10:56 DEPART</strong> Salzburg — RJX 19962 · Wagon 33 QUIET ZONE · Seats 24/25/26/27 · Phones silent</div></div>
+    <div class="da"><div class="adot rose"></div><div class="at"><strong>13:04 Arrive Innsbruck · 26-MINUTE CONNECTION ⚠</strong> — check boards for RJ 85 platform, don't dawdle</div></div>
+    <div class="da"><div class="adot teal"></div><div class="at"><strong>13:30 DEPART</strong> Innsbruck — RJ 85 · Wagon 264 · Seats 51/52/53/54 · <em>Sit LEFT for Brenner Pass mountain views</em></div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>16:59</strong> Arrive Verona Porta Nuova · Taxi from rank outside (~€10, 10 min)</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>5:30 PM</strong> Check in Residenza Catullo via door code (get from host before travel day, save offline)</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>6:00 PM</strong> Verona Arena — 4-min walk · Built 30 AD · ~€12/adult · Magnificent at sunset</div></div>
+    <div class="da"><div class="adot"></div><div class="at">Piazza delle Erbe and Piazza Bra evening stroll</div></div>
+    <div class="da"><div class="adot teal"></div><div class="at"><strong>8:30 PM</strong> Dinner — Osteria del Duca, Via Arche Scaligere 2 (Romeo's family home) · <em>Reserve ahead for Saturday</em></div></div>
+    <div class="tip-inline"><strong>⚠ Checkout 10:30 AM tomorrow · Pack tonight.</strong></div>
+  </div>
+</div>
+
+<div class="dc">
+  <div class="dh"><div><div class="dn">Day 11</div><div class="dd">Sun, Jun 28</div></div><div class="dl">Verona Morning → Milan Evening</div></div>
+  <div class="db">
+    <div class="da"><div class="adot"></div><div class="at"><strong>8:00 AM</strong> Final Verona breakfast · Piazza delle Erbe Sunday morning market is beautiful</div></div>
+    <div class="da"><div class="adot"></div><div class="at">Morning options: Ponte Pietra (Roman bridge, best morning light) · Juliet's House quieter at 9 AM · Castel San Pietro viewpoint for panoramas · or simply sit at a café in Piazza delle Erbe</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>10:30 AM</strong> Checkout Residenza Catullo · Bags to station</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>~1:00 PM</strong> Frecciarossa Verona → Milano Centrale (~1h 15m, ~€35) — buy on Trenitalia app night before</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>~2:30 PM</strong> Check in Suite Vitruvio 43 (same apartment as arrival) · Drop bags and head out</div></div>
+    <div class="da"><div class="adot"></div><div class="at">Milan afternoon: Duomo rooftop + Brera · OR Navigli canals + Sunday antiques market</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>6:00 PM</strong> Aperitivo hour — Milan invented this. Spritz at any Navigli bar includes free snacks.</div></div>
+    <div class="da"><div class="adot teal"></div><div class="at"><strong>7:30 PM</strong> Final dinner — celebrate the trip 🥂 Trattoria del Nuovo Macello (Via Cesare Lombroso 20)</div></div>
+    <div class="tip-inline"><strong>⚠ Pack everything tonight. Weigh bags. Passports in carry-on. Set alarm 7:00 AM. Leftover coins: spend — Canadian banks don't take them.</strong></div>
+  </div>
+</div>
+
+<div class="dc">
+  <div class="dh"><div><div class="dn">Day 12</div><div class="dd">Mon, Jun 29</div></div><div class="dl">Fly Home</div></div>
+  <div class="db">
+    <div class="da"><div class="adot"></div><div class="at"><strong>7:00 AM</strong> Wake up · Cornetto and cappuccino at bar near hotel · Last taste of Italy</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>8:30 AM</strong> Checkout Suite Vitruvio 43 · 700ft to Centrale basement platform (follow Malpensa Express signs)</div></div>
+    <div class="da"><div class="adot rose"></div><div class="at"><strong>9:30 AM LATEST</strong> Malpensa Express departs Centrale (~52 min, ~€13/adult, Trenord app)</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>~10:22 AM</strong> Arrive Malpensa T1 · Check in · Security · Find gate · <em>Confirm T1, not T2</em></div></div>
+    <div class="da"><div class="adot teal"></div><div class="at"><strong>12:15</strong> MXP → YUL (AC895, A330-300) · Meal + Snack · 8h 45m</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>15:00</strong> Arrive YUL · Canadian customs (ArriveCAN app or eDeclaration kiosk) · 1h 40m connection</div></div>
+    <div class="da"><div class="adot"></div><div class="at"><strong>16:40</strong> YUL → CLE (1h 34m) · Bags checked through, no re-check at YUL</div></div>
+    <div class="da"><div class="adot teal"></div><div class="at"><strong>18:14</strong> Arrive Cleveland 🏠 Trip complete. Unpacking can wait until tomorrow.</div></div>
+  </div>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FLIGHTS
+══════════════════════════════════════════════ -->
+<section id="flights">
+<div class="sec-title">Flights</div>
+<div class="card">
+  <div class="ch"><div><div class="card-title">Outbound — Thu Jun 18</div><div class="card-sub">Air Canada</div></div><span class="badge bg">Confirmed</span></div>
+  <div class="frt">
+    <div class="apt"><div class="apc">CLE</div><div class="apt-t">14:40</div></div>
+    <div class="fl"><div class="fl-d">1h 45m · Embraer E175</div><div class="fl-b"></div><div class="fl-n">AC8648</div></div>
+    <div class="apt"><div class="apc">YUL</div><div class="apt-t">16:25</div></div>
+  </div>
+  <div style="font-size:12px;color:var(--ink-m);margin-bottom:.65rem;text-align:center">~4 hr layover · Eat dinner at YUL</div>
+  <div class="frt">
+    <div class="apt"><div class="apc">YUL</div><div class="apt-t">20:45</div></div>
+    <div class="fl"><div class="fl-d">~8h 35m overnight · A330-300</div><div class="fl-b"></div><div class="fl-n">AC894</div></div>
+    <div class="apt"><div class="apc">MXP</div><div class="apt-t">10:20+1</div></div>
+  </div>
+  <div class="divider"></div>
+  <div class="ir"><span class="il">Aircraft</span><span class="iv">A330-300 · Meal + Breakfast served</span></div>
+  <div class="ir"><span class="il">Tip</span><span class="iv">Set watches to Milan time (UTC+2) on boarding</span></div>
+</div>
+<div class="card">
+  <div class="ch"><div><div class="card-title">Return — Mon Jun 29</div><div class="card-sub">Air Canada</div></div><span class="badge bg">Confirmed</span></div>
+  <div class="frt">
+    <div class="apt"><div class="apc">MXP</div><div class="apt-t">12:15</div></div>
+    <div class="fl"><div class="fl-d">~8h 45m · A330-300</div><div class="fl-b"></div><div class="fl-n">AC895</div></div>
+    <div class="apt"><div class="apc">YUL</div><div class="apt-t">15:00</div></div>
+  </div>
+  <div style="font-size:12px;color:var(--ink-m);margin-bottom:.65rem;text-align:center">1h 40m connection · same Air Canada booking, bags checked through to CLE</div>
+  <div class="frt">
+    <div class="apt"><div class="apc">YUL</div><div class="apt-t">16:40</div></div>
+    <div class="fl"><div class="fl-d">1h 34m</div><div class="fl-b"></div><div class="fl-n">—</div></div>
+    <div class="apt"><div class="apc">CLE</div><div class="apt-t">18:14</div></div>
+  </div>
+  <div class="divider"></div>
+  <div class="ir"><span class="il">⚠ Critical</span><span class="iv">Malpensa Express from Centrale by 9:30 AM · Terminal 1</span></div>
+  <div class="ir"><span class="il">Customs</span><span class="iv">ArriveCAN app — complete on the flight</span></div>
+</div>
+<div class="card">
+  <div class="card-title" style="margin-bottom:.65rem">Airport Transfers — Malpensa Express</div>
+  <div class="ir"><span class="il">App</span><span class="iv">Trenord</span></div>
+  <div class="ir"><span class="il">Journey</span><span class="iv">52 min · Every 30 min</span></div>
+  <div class="ir"><span class="il">Cost</span><span class="iv">~€13/adult · Kids free · Platform in Centrale basement</span></div>
+  <div class="ir"><span class="il">Jun 19</span><span class="iv">Aim for 11:00 AM train after landing 10:20</span></div>
+  <div class="ir"><span class="il">Jun 29</span><span class="iv">Depart Centrale by 9:30 AM latest</span></div>
+  <div class="ir"><span class="il">⚠ Validate</span><span class="iv">Yellow machine on platform before boarding</span></div>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     TRAINS
+══════════════════════════════════════════════ -->
+<section id="trains">
+<div class="sec-title">Train Tickets</div>
+
+<div class="card">
+  <div class="ch"><div><div class="card-title">Zürich HB → Salzburg Hbf</div><div class="card-sub">Thu Jun 25</div></div><span class="badge br">Non-Refundable ⚠</span></div>
+  <div class="ts">
+    <div class="trl"><span class="tc">Zürich HB</span><span class="ta">→</span><span class="tc">Salzburg Hbf</span></div>
+    <div class="tm">RJX 13483 · Departs 14:32 · Arrives 21:04 · 6h 32m</div>
+    <div class="sg">
+      <div class="sc">Wagon <strong>24</strong> · Table seats</div>
+      <div class="sc">Varun · Window <strong>55</strong></div>
+      <div class="sc">Renuka · Window <strong>56</strong></div>
+      <div class="sc">Nishka · Aisle <strong>57</strong></div>
+      <div class="sc">Elina · Aisle <strong>54</strong></div>
+      <div class="sc">Wi-Fi · Bistro car</div>
+    </div>
+  </div>
+  <div class="ir"><span class="il">Booking ref</span><span class="iv" style="font-family:monospace;font-size:11.5px">0376 6471 3384 3665</span></div>
+  <div class="ir"><span class="il">Varun</span><span class="iv" style="font-family:monospace;font-size:11px">2885 3912 2744 3161 · €34.90</span></div>
+  <div class="ir"><span class="il">Renuka</span><span class="iv" style="font-family:monospace;font-size:11px">2574 7497 0907 3152 · €34.90</span></div>
+  <div class="ir"><span class="il">Nishka</span><span class="iv" style="font-family:monospace;font-size:11px">2698 0034 3670 4581 · Free</span></div>
+  <div class="ir"><span class="il">Elina</span><span class="iv" style="font-family:monospace;font-size:11px">2608 7869 5415 3724 · Free</span></div>
+  <div class="ir"><span class="il">⚠ Print</span><span class="iv">A4 white paper · Photo ID required at border</span></div>
+  <div class="ir"><span class="il">On platform</span><span class="iv">By 14:25 latest</span></div>
+</div>
+
+<div class="card">
+  <div class="ch"><div><div class="card-title">Salzburg → Innsbruck → Verona</div><div class="card-sub">Sat Jun 27</div></div><span class="badge br">Non-Refundable ⚠</span></div>
+  <div class="ts">
+    <div class="trl"><span class="tc">Salzburg Hbf</span><span class="ta">→</span><span class="tc">Innsbruck Hbf</span></div>
+    <div class="tm">RJX 19962 · 10:56 → 13:04 · QUIET ZONE</div>
+    <div class="sg">
+      <div class="sc">Wagon <strong>33</strong> · Quiet Zone</div>
+      <div class="sc">Seats <strong>24 · 25 · 26 · 27</strong></div>
+      <div class="sc">Window 25 & 26 · Aisle 24 & 27</div>
+      <div class="sc">Phones silent in wagon</div>
+    </div>
+  </div>
+  <div class="ts" style="margin-top:.4rem">
+    <div class="trl"><span class="tc">Innsbruck Hbf</span><span class="ta">→</span><span class="tc">Verona P. Nuova</span></div>
+    <div class="tm">RJ 85 · 13:30 → 16:59 · Brenner Pass 🏔️</div>
+    <div class="sg">
+      <div class="sc">Wagon <strong>264</strong></div>
+      <div class="sc">Seats <strong>51 · 52 · 53 · 54</strong></div>
+      <div class="sc">Window 51 & 53 · Aisle 52 & 54</div>
+      <div class="sc">Sit LEFT for mountain views</div>
+    </div>
+  </div>
+  <div class="ir"><span class="il">Booking ref</span><span class="iv" style="font-family:monospace;font-size:11.5px">0443 1665 1819 9564</span></div>
+  <div class="ir"><span class="il">Cost</span><span class="iv">€33 each · Elina free</span></div>
+  <div class="ir"><span class="il">⚠ Connection</span><span class="iv">Only 26 minutes in Innsbruck — move promptly</span></div>
+  <div class="ir"><span class="il">⚠ Print</span><span class="iv">A4 white paper · Photo ID at border</span></div>
+</div>
+
+<div class="sec-title-sm">Still to Book</div>
+<div class="card">
+  <div class="card-title" style="margin-bottom:.65rem">Swiss Travel Pass</div>
+  <div class="ir"><span class="il">Valid</span><span class="iv">Jun 21–24 (4 days)</span></div>
+  <div class="ir"><span class="il">Buy</span><span class="iv">2 adults + Family Card (kids free) · sbb.ch</span></div>
+  <div class="ir"><span class="il">Cost</span><span class="iv">~CHF 618</span></div>
+  <div class="ir"><span class="il">When</span><span class="iv">May or early June</span></div>
+  <div class="ir"><span class="il">Covers</span><span class="iv">All trains, boats, buses, Mt Rigi 100%, Männlichen 50%, Jungfraujoch 25%</span></div>
+</div>
+<div class="card">
+  <div class="card-title" style="margin-bottom:.65rem">Remaining Legs</div>
+  <div class="ir"><span class="il">Jun 21</span><span class="iv">Bellano → Lucerne · SBB.ch · Book weeks ahead</span></div>
+  <div class="ir"><span class="il">Jun 23</span><span class="iv">Luzern–Interlaken Express seat (~5 CHF with Swiss Pass)</span></div>
+  <div class="ir"><span class="il">Jun 25 AM</span><span class="iv">Wengen → Zürich · ~CHF 140 · SBB.ch</span></div>
+  <div class="ir"><span class="il">Jun 28 ~1 PM</span><span class="iv">Verona → Milan Frecciarossa · ~€35 · Trenitalia app (night before)</span></div>
+  <div class="ir"><span class="il">Jun 19 / 29</span><span class="iv">Malpensa Express · ~€13/adult · Trenord app</span></div>
+  <div class="ir"><span class="il">Jun 20</span><span class="iv">Milan → Bellano · Trenord · Day of · No reservation needed</span></div>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     HOTELS
+══════════════════════════════════════════════ -->
+<section id="hotels">
+<div class="sec-title">All 10 Nights</div>
+<div class="card">
+  <div class="hr"><div class="hn">19<small>Jun</small></div><div class="hni"><div class="hname">Suite Vitruvio 43</div><div class="hadr">Via Vitruvio 43 · Milan · Near Centrale</div><div class="hnote">2-bed apartment · Also night of Jun 28 · 700ft from station</div></div></div>
+  <div class="divider"></div>
+  <div class="hr"><div class="hn">20<small>Jun</small></div><div class="hni"><div class="hname">house poppa</div><div class="hadr">Via Marinai d'Italia 11, Bellano, Lake Como</div><div class="hnote">Score 9.8 · Host: Sissi · 5 min walk from station</div></div></div>
+  <div class="divider"></div>
+  <div class="hr"><div class="hn">21–22<small>Jun</small></div><div class="hni"><div class="hname">Cosy flat 17/2</div><div class="hadr">Sonnenrain 17, 6006 Luzern</div><div class="hnote">Ref: KZV-SLU-000045.1 · 2 nights · 15 min walk to Chapel Bridge</div></div></div>
+  <div class="divider"></div>
+  <div class="hr"><div class="hn">23–24<small>Jun</small></div><div class="hni"><div class="hname">Central Wengen Wonderland</div><div class="hadr">Mezzanine Studio, Wengen</div><div class="hnote">Car-free village 🚗🚫 · Coop grocery nearby · 2 nights · Check out by 10 AM Jun 25 ⚠</div></div></div>
+  <div class="divider"></div>
+  <div class="hr"><div class="hn">25–26<small>Jun</small></div><div class="hni"><div class="hname">Hotel Turnerwirt</div><div class="hadr">Linzer Bundesstraße 54, Salzburg</div><div class="hnote">Conf: 6763148607 · PIN: 0528 · Quadruple Room · Free bus pass 🎫 · Late arrival: +43 662 422 080</div></div></div>
+  <div class="divider"></div>
+  <div class="hr"><div class="hn">27<small>Jun</small></div><div class="hni"><div class="hname">Residenza Catullo</div><div class="hadr">Via Valerio Catullo 3, Città Antica, Verona</div><div class="hnote">Score 8.6 · Location 9.7 · $218 · Self check-in by code · 4 min to Arena · Checkout 10:30 AM ⚠</div></div></div>
+  <div class="divider"></div>
+  <div class="hr"><div class="hn">28<small>Jun</small></div><div class="hni"><div class="hname">Suite Vitruvio 43</div><div class="hadr">Via Vitruvio 43 · Milan · Near Centrale</div><div class="hnote">Same as arrival night · Checkout by 9 AM Jun 29 for flight ⚠</div></div></div>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     TO-DO
+══════════════════════════════════════════════ -->
+<section id="todo">
+<div class="sec-title">Pre-Departure Checklist</div>
+<p style="font-size:12.5px;color:var(--ink-m);margin-bottom:.9rem">Tap to mark complete</p>
+<div class="ti" onclick="td(this)"><div class="tck"></div><div class="tt">Swiss Travel Pass 4-day × 2 adults + Family Card (kids free) — sbb.ch</div><div class="tam">~CHF 618</div></div>
+<div class="ti" onclick="td(this)"><div class="tck"></div><div class="tt">Bellano → Lucerne via Lugano — SBB.ch, book weeks before</div><div class="tam">TBD</div></div>
+<div class="ti" onclick="td(this)"><div class="tck"></div><div class="tt">Luzern–Interlaken Express seat reservation (with Swiss Pass)</div><div class="tam">~5 CHF</div></div>
+<div class="ti" onclick="td(this)"><div class="tck"></div><div class="tt">Wengen → Zürich Jun 25 AM — SBB.ch, closer to date</div><div class="tam">~CHF 140</div></div>
+<div class="ti" onclick="td(this)"><div class="tck"></div><div class="tt">Duomo Milano rooftop tickets — book online before departure</div><div class="tam">~€13–15/pp</div></div>
+<div class="ti" onclick="td(this)"><div class="tck"></div><div class="tt">Verona Arena tickets — pre-book for Saturday night (arena.it)</div><div class="tam">TBD</div></div>
+<div class="ti" onclick="td(this)"><div class="tck"></div><div class="tt">Malpensa Express tickets Jun 19 + Jun 29 — Trenord app</div><div class="tam">~€13/adult</div></div>
+<div class="ti" onclick="td(this)"><div class="tck"></div><div class="tt">Verona → Milan ~1 PM Frecciarossa — Trenitalia app, night before</div><div class="tam">~€35</div></div>
+<div class="ti" onclick="td(this)"><div class="tck"></div><div class="tt">Jungfraujoch decision — check webcam evening Jun 23 (jungfrau.ch)</div><div class="tam">CHF 600–800</div></div>
+<div class="ti" onclick="td(this)"><div class="tck"></div><div class="tt">Print Zürich→Salzburg AND Salzburg→Verona tickets on A4 white paper</div><div class="tam">⚠ Required</div></div>
+<div class="ti" onclick="td(this)"><div class="tck"></div><div class="tt">Get Residenza Catullo door codes from host before Jun 27 — save offline</div><div class="tam">Verona</div></div>
+<div class="ti" onclick="td(this)"><div class="tck"></div><div class="tt">Hotel Turnerwirt: flag late arrival if after 9 PM on Jun 25</div><div class="tam">+43 662 422 080</div></div>
+<div class="ti" onclick="td(this)"><div class="tck"></div><div class="tt">Install apps: Trenord · Trenitalia · SBB · DB Navigator · Google Translate</div><div class="tam">Free</div></div>
+<div class="ti" onclick="td(this)"><div class="tck"></div><div class="tt">Download offline Google Maps for Milan, Como, Lucerne, Wengen, Salzburg, Verona</div><div class="tam">Free</div></div>
+<div class="ti" onclick="td(this)"><div class="tck"></div><div class="tt">Download Google Translate offline packs for Italian + German</div><div class="tam">Free</div></div>
+<div class="ti" onclick="td(this)"><div class="tck"></div><div class="tt">Download ArriveCAN app for Canadian customs on return</div><div class="tam">Free</div></div>
+<div class="ti" onclick="td(this)"><div class="tck"></div><div class="tt">Notify credit cards of travel dates (Italy, Switzerland, Austria)</div><div class="tam"></div></div>
+<div class="ti" onclick="td(this)"><div class="tck"></div><div class="tt">Check all 4 passports — must be valid 6+ months past Jun 29</div><div class="tam">All 4</div></div>
+<div class="ti" onclick="td(this)"><div class="tck"></div><div class="tt">Check airline bag weight limits and weigh bags before leaving</div><div class="tam">Air Canada</div></div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     TIPS
+══════════════════════════════════════════════ -->
+<section id="tips">
+<div class="sec-title">Local Tips & Info</div>
+<div class="cg">
+  <div class="cc"><span class="cs">€</span><div class="cn">Euro</div><div class="cu">Italy · Austria</div></div>
+  <div class="cc"><span class="cs">CHF</span><div class="cn">Swiss Franc</div><div class="cu">Switzerland only</div></div>
+</div>
+<div class="tip-card">
+  <div class="tip-title">💱 Currency & Money</div>
+  <ul class="tip-list">
+    <li><strong>Italy & Austria: Euro (€)</strong> · Switzerland: <strong>Swiss Franc (CHF)</strong> — don't mix at border towns</li>
+    <li>1 USD ≈ 0.92 EUR ≈ 0.88 CHF — check rates before departure</li>
+    <li>Cards work almost everywhere in Switzerland & Austria. Italy: carry some cash for smaller places.</li>
+    <li>ATMs give best rates — avoid airport currency kiosks</li>
+    <li>Switzerland is significantly more expensive — budget ~2× Italy for meals and activities</li>
+    <li>Tipping: Italy €1–2 fine. Switzerland/Austria 5–10% for good service, given directly. Say <em>Stimmt so</em> in Austria to keep the change.</li>
+    <li><strong>Coperto</strong> — per-person cover charge on Italian restaurant bills (€1–3). Legal and normal, not a scam.</li>
+  </ul>
+</div>
+<div class="tip-card">
+  <div class="tip-title">🗣️ Language Quick Reference</div>
+  <ul class="tip-list">
+    <li><strong>Italy:</strong> <em>Grazie (thanks) · Prego (welcome) · Scusi (excuse me) · Il conto, per favore (the bill please) · Dov'è…? (Where is…?) · Bellissimo! (Beautiful!)</em></li>
+    <li><strong>Switzerland/Austria:</strong> <em>Grüezi (Swiss hello) · Grüß Gott (Austrian hello) · Danke sehr (thank you) · Bitte (please) · Entschuldigung (excuse me) · Wie viel kostet das? (How much?) · Prost! (Cheers!)</em></li>
+    <li>Swiss German is very different from standard German — signs are standard German, but spoken dialect can be hard to follow. English widely understood in tourist areas.</li>
+  </ul>
+</div>
+<div class="tip-card">
+  <div class="tip-title">🇮🇹 Milan & Lake Como</div>
+  <ul class="tip-list">
+    <li><strong>Duomo rooftop:</strong> Book online — summer queues are brutal without a booking</li>
+    <li>Lake Como: go before 11 AM to beat day-trippers</li>
+    <li>Varenna station is UP the hill — 10 min steep walk DOWN to harbour. Train back to Bellano is just 5 min.</li>
+    <li>Validate ALL metro/tram tickets before boarding — €50 fine if caught</li>
+    <li>Dinner in Italy starts late: 7:30–8 PM is normal. Kitchens close between meals.</li>
+    <li>Water: ask specifically for <em>acqua del rubinetto</em> (tap water) — otherwise you'll get bottled and be charged</li>
+    <li>Shops close 1–3 PM for lunch. Plan around this.</li>
+  </ul>
+</div>
+<div class="tip-card">
+  <div class="tip-title">🇨🇭 Switzerland</div>
+  <ul class="tip-list">
+    <li>Swiss trains leave on the dot — be on the platform 2 min early</li>
+    <li>Wengen is <strong>car-free</strong> — no roads. Safe for kids to roam. Magical.</li>
+    <li>Jungfraujoch at 3,454m — move slowly, drink water, mild altitude effects common even in June</li>
+    <li>Check jungfrau.ch webcam the <strong>evening before</strong> — a cloudy Jungfraujoch is not worth it</li>
+    <li>Tap water is excellent everywhere in Switzerland. Drinking fountains supply the same water as bottles.</li>
+    <li>Supermarkets: <strong>Migros and Coop</strong> — great for affordable breakfasts and lunches</li>
+    <li>Sunday: many shops closed — stock up Saturday</li>
+    <li>Quiet hours strictly observed after 10 PM including in hotel corridors</li>
+  </ul>
+</div>
+<div class="tip-card">
+  <div class="tip-title">🇦🇹 Salzburg</div>
+  <ul class="tip-list">
+    <li>Hotel Turnerwirt free bus pass — use it for every Old Town trip (every 10 min, 10–15 min ride)</li>
+    <li>Hohensalzburg Fortress: take funicular up, walk down for best experience</li>
+    <li>Mozartkugel: buy ONLY at <strong>Konditorei Fürst</strong> (round silver tin, Brodgasse 13) — not the souvenir shop imitations</li>
+    <li>Greet people with <em>Grüß Gott</em> — the standard Austrian greeting, not Guten Tag</li>
+    <li>Coffee houses: you can nurse one coffee for hours reading newspapers — completely acceptable</li>
+    <li>June evenings are long (sunset ~9 PM) — great for late Salzach River walks</li>
+  </ul>
+</div>
+<div class="tip-card">
+  <div class="tip-title">🇮🇹 Verona</div>
+  <ul class="tip-list">
+    <li>Verona Arena: Roman amphitheatre from 30 AD — still hosts summer opera. Pre-book tickets (arena.it).</li>
+    <li>Self check-in at Residenza Catullo — <strong>get door codes from host before travel day, save offline</strong></li>
+    <li>Saturday night: restaurants fill fast. Reserve Osteria del Duca ahead.</li>
+    <li>Checkout is 10:30 AM — earlier than most hotels. Pack the night before.</li>
+    <li>Local wines: Amarone and Valpolicella from the Veneto region. Try at dinner.</li>
+    <li>Juliet's House (Casa di Giulietta): touristy but worth a look from the street. Quieter at 9 AM.</li>
+  </ul>
+</div>
+<div class="tip-card">
+  <div class="tip-title">🌡️ Weather & Packing</div>
+  <ul class="tip-list">
+    <li>Italy late June: 25–32°C. Light clothes, sunscreen essential.</li>
+    <li>Lucerne/Wengen valley: 15–22°C. Pack a mid-layer.</li>
+    <li><strong>Jungfraujoch: near 0°C even in June</strong> — everyone needs warm jacket, hat, and gloves</li>
+    <li>Alps afternoons: thunderstorms common. Mornings clearer — do mountain excursions early.</li>
+    <li>Salzburg: 22–27°C, pleasant.</li>
+    <li>Comfortable walking shoes non-negotiable — expect 8–12 km per day</li>
+    <li>Small daypack — luggage stays at hotels while you explore</li>
+  </ul>
+</div>
+<div class="tip-card">
+  <div class="tip-title">👧 Tips for Nishka & Elina</div>
+  <ul class="tip-list">
+    <li>Kids ride free on Swiss trains with the Family Card — keep the pass handy</li>
+    <li>Wengen is car-free — safe to walk around independently</li>
+    <li><strong>Innsbruck connection: only 26 minutes</strong> — stay together, move quickly off the train on Jun 27</li>
+    <li>Gelato tip: walk one street back from tourist sites for authentic, cheaper gelato. Covered metal tubs = artisanal.</li>
+    <li>Italian personal pizzas are not shared — each person usually gets their own!</li>
+    <li>Alpine wildlife to watch for: marmots (loud whistle sound), ibex, chamois, golden eagle</li>
+  </ul>
+</div>
+<div class="tip-card">
+  <div class="tip-title">📱 Apps to Install</div>
+  <ul class="tip-list">
+    <li><strong>Trenord</strong> — Milan/Como/Malpensa (Italian regional)</li>
+    <li><strong>Trenitalia</strong> — Verona → Milan Frecciarossa</li>
+    <li><strong>SBB</strong> — Swiss Federal Railways (all Swiss trains)</li>
+    <li><strong>DB Navigator</strong> — Austrian/cross-border trains</li>
+    <li><strong>Google Maps</strong> — download offline maps for each city before leaving</li>
+    <li><strong>Google Translate</strong> — download Italian + German offline packs</li>
+    <li><strong>meteoswiss.ch</strong> — Swiss mountain weather (check night before excursions)</li>
+    <li><strong>jungfrau.ch</strong> — webcam for Jungfraujoch decision evening Jun 23</li>
+  </ul>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     CULTURAL PRIMER
+══════════════════════════════════════════════ -->
+<section id="primer">
+<div class="sec-title">Cultural &amp; Historical Primer</div>
+<p style="font-size:12.5px;color:var(--ink-m);margin-bottom:1rem">Read as a family before the trip — context that transforms sightseeing into understanding. Tap each section to expand.</p>
+
+<!-- ALPS -->
+<div class="primer-part">
+  <div class="pp-header" onclick="togglePrimer(this)">
+    <div><div class="pp-title"><span class="pp-flag">🏔</span>The Alps</div><div class="pp-sub">Geography · Geology · Ecology · The iconic peaks you will see</div></div>
+    <div class="pp-arrow">›</div>
+  </div>
+  <div class="pp-body">
+    <div class="primer-section">
+      <h4>At a Glance</h4>
+      <div class="factbox"><div class="factbox-grid">
+        <div class="fb-item"><strong>Length</strong>~1,200 km (France to Slovenia)</div>
+        <div class="fb-item"><strong>Highest peak</strong>Mont Blanc, 4,808m</div>
+        <div class="fb-item"><strong>Countries</strong>France, Italy, Switzerland, Austria + more</div>
+        <div class="fb-item"><strong>Glaciers</strong>~1,800 (shrinking due to climate change)</div>
+        <div class="fb-item"><strong>Major rivers born here</strong>Rhine, Rhône, Inn, Po, Adige</div>
+        <div class="fb-item"><strong>Population</strong>~14 million in Alpine region</div>
+      </div></div>
+      <p>The Alps are Europe's greatest mountain range — a sweeping arc that is the spine of central Europe. Think of them as the backbone that divides Mediterranean Europe from Northern Europe, and you understand why they have shaped history, trade, and culture for millennia.</p>
+    </div>
+    <div class="primer-section">
+      <h4>How They Were Formed</h4>
+      <p>The Alps formed from the collision of the African and Eurasian tectonic plates over tens of millions of years. The seafloor of the ancient Tethys Sea buckled and folded upward — which is why you can find <strong>marine fossils at Alpine summits</strong>. The rocks at the top of the Matterhorn were once at the bottom of an ancient sea. The distinctive U-shaped Alpine valleys were carved by glaciers during the ice ages. The Lauterbrunnen Valley near Wengen — which you will see — is one of the most dramatic glacial valleys in the world, its walls rising 1,000 metres on either side.</p>
+      <div class="did-you-know"><strong>Did you know?</strong> The Lauterbrunnen Valley near Wengen was the inspiration for J.R.R. Tolkien's Rivendell. Tolkien visited in 1911 and sketched the valley — you can see his watercolour in his letters. The 72 waterfalls cascading down its walls made such an impression.</div>
+    </div>
+    <div class="primer-section">
+      <h4>The Three Iconic Peaks from Wengen</h4>
+      <div class="peak-grid">
+        <div class="peak-card"><div class="pk-name">Eiger</div><div class="pk-alt">3,967m</div><div class="pk-note">Name means 'Ogre' · Terrifying North Face (Nordwand) · First climbed 1938 after decades of fatal attempts · Dozens died trying</div></div>
+        <div class="peak-card"><div class="pk-name">Mönch</div><div class="pk-alt">4,107m</div><div class="pk-note">Name means 'Monk' · Stands between Eiger and Jungfrau protecting the Virgin from the Ogre</div></div>
+        <div class="peak-card"><div class="pk-name">Jungfrau</div><div class="pk-alt">4,158m</div><div class="pk-note">Name means 'Virgin' · First climbed 1811 · Jungfraujoch railway bored through the Eiger + Mönch, completed 1912</div></div>
+      </div>
+    </div>
+    <div class="primer-section">
+      <h4>Alpine Weather in June</h4>
+      <p>At valley level (Wengen ~1,274m): 15–22°C on sunny days. At Männlichen (~2,230m): noticeably cooler. At Jungfraujoch (3,454m): near freezing, -5°C to +5°C even in June. Wind chill makes it feel colder. <strong>Afternoon thunderstorms are common</strong> — mornings are typically clearer. A summit clear at 8 AM can be socked in by noon. Always check meteoswiss.ch the night before.</p>
+    </div>
+    <div class="primer-section">
+      <h4>Wildlife to Watch For</h4>
+      <div class="wildlife-item"><span class="wildlife-name">Marmot</span>Large ground squirrel — their loud whistle is the iconic Alpine sound. Common at Männlichen.</div>
+      <div class="wildlife-item"><span class="wildlife-name">Ibex (Steinbock)</span>Wild goat with curved horns, seen on rocky slopes near Kleine Scheidegg</div>
+      <div class="wildlife-item"><span class="wildlife-name">Chamois</span>Mountain antelope, fast and graceful, common throughout the Alps</div>
+      <div class="wildlife-item"><span class="wildlife-name">Golden Eagle</span>Magnificent raptor, wingspan up to 2.2m, soars above the valleys</div>
+      <div class="wildlife-item"><span class="wildlife-name">Alpine Chough</span>Black bird with yellow beak, very common at Jungfraujoch altitude</div>
+    </div>
+    <div class="primer-section">
+      <h4>Jungfraujoch — "Top of Europe"</h4>
+      <p>At 3,454 metres, Jungfraujoch is the highest railway station in Europe. The railway was bored through the Eiger and Mönch mountains over <strong>16 years of tunnelling</strong>, completed in 1912. It connects to the vast Aletsch Glacier — Europe's largest — below. If you stand on the glacier, you are standing on something that has existed continuously for thousands of years, and is now retreating by metres every year due to warming.</p>
+    </div>
+    <div class="quote-block">"The mountains are calling and I must go." — John Muir</div>
+  </div>
+</div>
+
+<!-- SWITZERLAND -->
+<div class="primer-part">
+  <div class="pp-header" onclick="togglePrimer(this)">
+    <div><div class="pp-title"><span class="pp-flag">🇨🇭</span>Switzerland</div><div class="pp-sub">History · Direct democracy · Lucerne · Wengen · Swiss culture</div></div>
+    <div class="pp-arrow">›</div>
+  </div>
+  <div class="pp-body">
+    <div class="primer-section">
+      <h4>At a Glance</h4>
+      <div class="factbox"><div class="factbox-grid">
+        <div class="fb-item"><strong>Capital</strong>Bern (not Zürich!)</div>
+        <div class="fb-item"><strong>Population</strong>8.9 million</div>
+        <div class="fb-item"><strong>Languages</strong>German, French, Italian, Romansh</div>
+        <div class="fb-item"><strong>Currency</strong>Swiss Franc (CHF)</div>
+        <div class="fb-item"><strong>Founded</strong>August 1, 1291</div>
+        <div class="fb-item"><strong>EU member</strong>No — bilateral agreements</div>
+        <div class="fb-item"><strong>Neutral since</strong>1815 · UN only since 2002</div>
+        <div class="fb-item"><strong>GDP/capita</strong>~$93,000 — among world's highest</div>
+      </div></div>
+    </div>
+    <div class="primer-section">
+      <h4>A Brief History</h4>
+      <p>Switzerland's founding traces to August 1, 1291, when three Alpine communities — Uri, Schwyz, and Unterwalden — formed an alliance against the Habsburg dynasty of Austria. The name 'Switzerland' comes from Schwyz. Over the following centuries, more cantons joined, and Swiss mercenaries became the most sought-after soldiers in Europe — a tradition that continues today in the <strong>Swiss Guard protecting the Vatican</strong>.</p>
+      <p>Switzerland's neutrality was formally recognised at the Congress of Vienna in 1815. This neutrality has been maintained through two World Wars, making Switzerland the home of international organisations, the Red Cross (founded Geneva 1863), and the world's diplomatic community.</p>
+      <div class="did-you-know"><strong>Did you know?</strong> Switzerland has compulsory military service for all male citizens, and many Swiss households keep their army-issue assault rifle at home even after service. The Swiss military also maintains an elaborate network of hidden bunkers in the Alps, only recently being declassified.</div>
+    </div>
+    <div class="primer-section">
+      <h4>Swiss Direct Democracy</h4>
+      <p>Switzerland has the world's most direct democracy. Citizens vote on virtually anything through referendums, four times a year. With 50,000 signatures, any law can be challenged. With 100,000 signatures, constitutional amendments can be proposed. Swiss voters have voted on everything from banning nuclear power to giving every citizen a basic income (they voted no in 2016). This partly explains Switzerland's legendary stability and pristine public infrastructure.</p>
+    </div>
+    <div class="primer-section">
+      <h4>The Language Patchwork</h4>
+      <p>Switzerland has 4 official languages: <strong>German (~63%), French (~23%), Italian (~8%), Romansh (~0.5%)</strong>. In Lucerne and Wengen you are in German-speaking Switzerland. When you pass through Lugano on the way to Lucerne, you are in Italian-speaking Ticino. The linguistic boundaries (called the Röstigraben — literally 'rösti ditch') are remarkably precise. Swiss German is so different from standard German that German speakers can struggle to understand it.</p>
+    </div>
+    <div class="primer-section">
+      <h4>Lucerne — Switzerland's Most Beautiful City</h4>
+      <p>Lucerne sits where the Reuss River flows out of Lake Lucerne, surrounded by mountains. <strong>The Chapel Bridge (Kapellbrücke)</strong>, built in 1333, is the oldest covered wooden bridge in Europe and Switzerland's most photographed landmark. Much of it was destroyed in a fire in 1993 and painstakingly rebuilt — you can still see original charred timbers preserved as a reminder.</p>
+      <div class="did-you-know"><strong>Did you know?</strong> Richard Wagner lived in Lucerne for six years (1866–1872) and composed several major works here, including the last acts of Siegfried. His villa, Tribschen, is now a museum on the lakeshore. Lucerne's world-famous music festival was partly conceived in his honour.</div>
+    </div>
+    <div class="primer-section">
+      <h4>Wengen — Life Without Cars</h4>
+      <p>Wengen (population ~1,300) sits at 1,274m on a sun-facing terrace above the Lauterbrunnen valley. <strong>Cars are completely prohibited</strong> — no roads connect Wengen to the outside world, only the cogwheel railway since 1893. The village gets around on foot and small electric vehicles. The absence of traffic noise is one of the first things visitors notice — along with the view. Wengen is also famous as host of the Lauberhorn Race — the longest and oldest downhill ski race in the world, held every January since 1930.</p>
+      <div class="quote-block">"I have never seen anything so beautiful in my life as those mountains and that valley." — Mary Shelley, after seeing the Bernese Alps, 1816</div>
+    </div>
+  </div>
+</div>
+
+<!-- ITALY -->
+<div class="primer-part">
+  <div class="pp-header" onclick="togglePrimer(this)">
+    <div><div class="pp-title"><span class="pp-flag">🇮🇹</span>Northern Italy</div><div class="pp-sub">Milan · Lake Como · Verona — history, culture, what makes them extraordinary</div></div>
+    <div class="pp-arrow">›</div>
+  </div>
+  <div class="pp-body">
+    <div class="primer-section">
+      <h4>At a Glance</h4>
+      <div class="factbox"><div class="factbox-grid">
+        <div class="fb-item"><strong>Capital</strong>Rome</div>
+        <div class="fb-item"><strong>Population</strong>60 million</div>
+        <div class="fb-item"><strong>Currency</strong>Euro (€)</div>
+        <div class="fb-item"><strong>UNESCO sites</strong>58 — more than any other country</div>
+        <div class="fb-item"><strong>Unified as nation</strong>Only 1861 — younger than the US</div>
+        <div class="fb-item"><strong>EU founding member</strong>Yes, 1957 Treaty of Rome</div>
+      </div></div>
+    </div>
+    <div class="primer-section">
+      <h4>Milan — Capital of the Modern North</h4>
+      <p>Milan is unlike any other Italian city. While Rome trades on antiquity and Florence on Renaissance glory, <strong>Milan is Italy's commercial, financial, and design capital</strong>. It has the energy of a northern European city. This is partly historical — Milan has been controlled at various times by the Romans, Byzantines, Lombards, Visconti and Sforza dynasties, Spanish, Austrians, and French before joining unified Italy in 1859. Each ruler left traces.</p>
+      <p>The <strong>Duomo di Milano</strong> — begun in 1386, not completed until 1965. Nearly 600 years in the making. The world's largest Gothic cathedral. 3,400 statues. 135 spires. Walking on the rooftop among the Gothic pinnacles is one of the great architectural experiences in Europe.</p>
+      <div class="did-you-know"><strong>Did you know?</strong> Galleria Vittorio Emanuele II was the world's first modern shopping mall, opened in 1877. The mosaic bull on the floor of the octagonal centre is a symbol of Turin — you spin on it for good luck. The heels of so many spinning tourists have worn a deep hole in the bull's testicles.</div>
+    </div>
+    <div class="primer-section">
+      <h4>Lake Como</h4>
+      <p>Lake Como is an inverted Y-shape carved by glaciers, 41km long and up to 410m deep — one of the deepest lakes in Europe. The lake is ringed by steep mountains that rise almost directly from the water, creating a microclimate milder than the surrounding region. This has attracted wealthy visitors since Roman times — <strong>Pliny the Younger had two villas here</strong>, and Julius Caesar himself had a retreat on the lake.</p>
+      <p>Varenna on the eastern shore (your ferry stop) is quieter and more authentically local. <strong>Bellagio</strong> sits at the tip of the central promontory — the view from its main piazza, with three arms of the lake stretching to the mountains, is one of those views that causes people to simply stop and stand.</p>
+      <div class="quote-block">"Lake Como is the most beautiful place in the world." — Winston Churchill</div>
+    </div>
+    <div class="primer-section">
+      <h4>Verona — City of the Arena and Romeo & Juliet</h4>
+      <p>Verona is one of Italy's best-preserved Roman and medieval cities — 2,000 years of history in an area small enough to walk across in 20 minutes. Unlike tourist-overwhelmed Venice, Verona feels like a real Italian city that happens to have extraordinary monuments in it.</p>
+      <p>The <strong>Verona Arena</strong> was built around 30 AD, in the reign of Emperor Augustus — the third-largest Roman amphitheatre still standing. Most remarkably, it is <strong>still actively used</strong>. Since 1913 it has hosted a world-famous outdoor opera festival every summer. Opera performed at night with candles lit by the audience and up to 15,000 people on ancient stone tiers is one of the great theatrical experiences in the world.</p>
+      <p>Shakespeare's Romeo and Juliet (written ~1594) is set in Verona. Although fictional, Verona has enthusiastically claimed the connection. The city receives <strong>6,000 love letters addressed to 'Juliet, Verona' every year</strong> — a team of volunteers called the 'Juliet Club' answers every single one, and a 'Dear Juliet' award is given annually to the most touching letter. None of this has any historical basis whatsoever, but it is deeply charming.</p>
+    </div>
+  </div>
+</div>
+
+<!-- AUSTRIA -->
+<div class="primer-part">
+  <div class="pp-header" onclick="togglePrimer(this)">
+    <div><div class="pp-title"><span class="pp-flag">🇦🇹</span>Austria &amp; Salzburg</div><div class="pp-sub">Habsburgs · Mozart · Baroque architecture · Sound of Music reality check</div></div>
+    <div class="pp-arrow">›</div>
+  </div>
+  <div class="pp-body">
+    <div class="primer-section">
+      <h4>At a Glance</h4>
+      <div class="factbox"><div class="factbox-grid">
+        <div class="fb-item"><strong>Capital</strong>Vienna</div>
+        <div class="fb-item"><strong>Population</strong>9 million</div>
+        <div class="fb-item"><strong>Language</strong>German (Austrian dialect)</div>
+        <div class="fb-item"><strong>Currency</strong>Euro (€)</div>
+        <div class="fb-item"><strong>Famous for</strong>Mozart, Beethoven, Freud, Klimt, Schiele</div>
+        <div class="fb-item"><strong>Alpine coverage</strong>~62% of country is mountainous</div>
+      </div></div>
+    </div>
+    <div class="primer-section">
+      <h4>The Habsburg Empire — 600 Years of Dominance</h4>
+      <p>The House of Habsburg ruled from the 13th century to 1918 — over 600 years. At their peak under Emperor Charles V, they controlled Spain, Austria, the Netherlands, parts of Germany, Bohemia, Hungary, and the Americas. The phrase 'the empire on which the sun never sets' was coined about the Habsburgs before the British. Their genius was acquiring territory through marriage rather than war: <em>"Bella gerant alii, tu felix Austria nube"</em> — "Let others wage war; you, happy Austria, marry."</p>
+      <p>The assassination of Archduke Franz Ferdinand in Sarajevo in 1914 triggered World War I. When Austria-Hungary lost, the empire dissolved overnight in 1918, leaving Austria as a small country of 6 million people, shocked by the sudden loss of its imperial identity.</p>
+      <div class="did-you-know"><strong>Did you know?</strong> Salzburg was not always part of Austria. Until 1816 it was an independent Prince-Archbishopric — essentially a Catholic theocracy. The Archbishops of Salzburg were among the most powerful rulers in the German-speaking world, and they funded the extraordinary baroque architecture you will see throughout the city.</div>
+    </div>
+    <div class="primer-section">
+      <h4>Salzburg — Baroque City</h4>
+      <p>The city's name means 'salt fortress' — it was built on the wealth of the salt trade. <strong>Salt was so valuable that Roman soldiers were sometimes paid in it — hence the word 'salary.'</strong> The Old Town you will walk through is one of the most complete baroque ensembles in the world, which is why it is a UNESCO World Heritage Site. Baroque architecture was the Catholic Church's deliberate response to the Protestant Reformation — dramatic ornamentation, curved forms, and overwhelming grandeur designed to inspire awe and faith.</p>
+      <p><strong>Hohensalzburg Fortress</strong> — perched on a 120-metre cliff — is the largest fully preserved medieval castle in Central Europe. It was never taken by force.</p>
+    </div>
+    <div class="primer-section">
+      <h4>Mozart — Salzburg's Most Famous Son</h4>
+      <p>Wolfgang Amadeus Mozart was born at <strong>Getreidegasse 9</strong> on January 27, 1756. He was performing publicly at 6, composing at 5. He died in Vienna at 35, leaving 626 catalogued compositions. His relationship with Salzburg was complicated — he spent much of his life trying to escape the Archbishop's employment, resenting being treated as a servant. His letter requesting release was answered with him literally being kicked out of the room. He spent his final decade in Vienna, where he died.</p>
+      <div class="factbox">
+        <p style="font-size:12px;font-weight:500;margin-bottom:.3rem">Mozart's greatest works — context for your visit:</p>
+        <div class="fb-item" style="margin-bottom:.25rem"><strong>The Magic Flute (1791)</strong> His final opera — fairy-tale about wisdom and enlightenment. Completed weeks before his death.</div>
+        <div class="fb-item" style="margin-bottom:.25rem"><strong>Requiem (1791)</strong> Left unfinished at his death — still performed at major state funerals worldwide</div>
+        <div class="fb-item"><strong>Symphony No. 40 in G minor</strong> His most emotionally intense symphony — brooding and urgent, unlike anything before it</div>
+      </div>
+    </div>
+    <div class="primer-section">
+      <h4>The Sound of Music — What's True and What Isn't</h4>
+      <p>The film (1965) is based loosely on the real von Trapp family. Captain Georg von Trapp was indeed a decorated Austrian naval officer. Maria was indeed a novice from Nonnberg Abbey who became governess then wife. They did indeed flee Austria after Hitler's annexation in 1938. However: <strong>the family escaped by train to Italy, not by hiking over the Alps to Switzerland</strong> (which would have been geographically absurd — the mountains south of Salzburg lead to Germany, not Switzerland). The real Georg von Trapp was reportedly not nearly as stern as depicted. The Mirabell Gardens, Nonnberg Abbey, and Leopoldskron Palace are all real and viewable.</p>
+      <div class="quote-block">"In Salzburg, I understood what it means for a city to be made of music." — Rainer Maria Rilke</div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOD & DRINK -->
+<div class="primer-part">
+  <div class="pp-header" onclick="togglePrimer(this)">
+    <div><div class="pp-title"><span class="pp-flag">🍝</span>Food &amp; Drink</div><div class="pp-sub">What to eat in Italy, Switzerland, and Austria — and why it tastes different</div></div>
+    <div class="pp-arrow">›</div>
+  </div>
+  <div class="pp-body">
+    <div class="primer-section">
+      <h4>Italian Food Philosophy</h4>
+      <p>Italian cooking is built on a principle almost opposite to French cuisine: use the fewest, freshest, highest-quality ingredients possible, and do as little to them as you can. Northern Italian cuisine reflects Alpine and Central European influences: <strong>butter rather than olive oil, risotto and polenta rather than pasta, veal and pork rather than lamb.</strong></p>
+    </div>
+    <div class="primer-section">
+      <h4>What to Eat in Milan & Verona</h4>
+      <div class="food-chip">Risotto alla Milanese</div><div class="food-chip">Cotoletta alla Milanese</div><div class="food-chip">Ossobuco</div><div class="food-chip">Panzerotti (Luini!)</div><div class="food-chip">Gelato</div><div class="food-chip">Aperol Spritz</div><div class="food-chip">Bigoli con l'anatra</div>
+      <p style="margin-top:.6rem"><strong>Italian Coffee Rules:</strong> Espresso is drunk standing at the bar in 90 seconds, costs ~€1.20. <strong>Cappuccino is morning-only</strong> — Italians find it strange after 11 AM. The bar culture — standing for a quick coffee — is deeply social and where local news is exchanged.</p>
+      <p>Gelato: look for shops where it's stored in covered metal tubs (artisanal), not piled high in neon pyramids (tourist trap). Ask locals.</p>
+    </div>
+    <div class="primer-section">
+      <h4>Swiss Food — Hearty Alpine Classics</h4>
+      <div class="food-chip">Fondue</div><div class="food-chip">Raclette</div><div class="food-chip">Rösti</div><div class="food-chip">Älplermagronen</div><div class="food-chip">Birchermüesli</div><div class="food-chip">Swiss chocolate</div>
+      <p style="margin-top:.5rem">Migros and Coop supermarkets are excellent for affordable lunches. Swiss wine is world-class but almost never exported — drink it there.</p>
+    </div>
+    <div class="primer-section">
+      <h4>Austrian Food — The Imperial Table</h4>
+      <div class="food-chip">Wiener Schnitzel</div><div class="food-chip">Tafelspitz</div><div class="food-chip">Gulasch</div><div class="food-chip">Knödel</div><div class="food-chip">Apfelstrudel</div><div class="food-chip">Mozartkugel (Fürst!)</div>
+      <p style="margin-top:.5rem">Austrian cuisine carries the legacy of the Habsburg empire — it absorbed influences from Hungary, Bohemia, Italy, and the Balkans. Richer and more elaborate than Swiss food.</p>
+      <p>Salzburg beer: <strong>Stiegl</strong> — the local brewery since 1492. Excellent.</p>
+      <p>Mozartkugeln: <strong>Only buy at Konditorei Fürst</strong>. The silver round tins are the originals from 1890. Everything else in the souvenir shops is an inferior imitation.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ETIQUETTE -->
+<div class="primer-part">
+  <div class="pp-header" onclick="togglePrimer(this)">
+    <div><div class="pp-title"><span class="pp-flag">🤝</span>Etiquette &amp; Culture</div><div class="pp-sub">How to be a respectful traveller across three countries</div></div>
+    <div class="pp-arrow">›</div>
+  </div>
+  <div class="pp-body">
+    <div class="primer-section">
+      <h4>Italy</h4>
+      <div class="etiq-grid">
+        <div class="etiq-item"><strong>Greetings</strong><span>Handshake for strangers. Cheek kisses (left then right) for friends. Wait for Italian to initiate.</span></div>
+        <div class="etiq-item"><strong>Dress</strong><span>Italians dress well always. Cover shoulders + knees for churches. Scarf in bag solves this.</span></div>
+        <div class="etiq-item"><strong>Meal timing</strong><span>Lunch 1–2:30 PM. Dinner 7:30–8:30 PM. Kitchens close between meals.</span></div>
+        <div class="etiq-item"><strong>Tipping</strong><span>Not mandatory. Round up or leave €1–2. The coperto (€1–3) cover charge is normal.</span></div>
+      </div>
+    </div>
+    <div class="primer-section">
+      <h4>Switzerland</h4>
+      <div class="etiq-grid">
+        <div class="etiq-item"><strong>Punctuality</strong><span>Sacred. Being 5 minutes late is an insult. Trains leave on the second.</span></div>
+        <div class="etiq-item"><strong>Quiet hours</strong><span>Strictly observed after 10 PM — including hotel corridors. Sunday is genuinely a day of rest.</span></div>
+        <div class="etiq-item"><strong>Sunday</strong><span>Many shops closed. Stock up Saturday. This is serious.</span></div>
+        <div class="etiq-item"><strong>Tipping</strong><span>Round up or leave 5–10%. Water from taps + fountains is excellent and free.</span></div>
+      </div>
+    </div>
+    <div class="primer-section">
+      <h4>Austria</h4>
+      <div class="etiq-grid">
+        <div class="etiq-item"><strong>Greeting</strong><span>"Grüß Gott" — the standard Austrian greeting (not "Guten Tag")</span></div>
+        <div class="etiq-item"><strong>Titles</strong><span>Austrians use formal titles (Doctor, Professor) more than anywhere else in Europe</span></div>
+        <div class="etiq-item"><strong>Coffee houses</strong><span>You can nurse one coffee for hours reading newspapers. Completely acceptable.</span></div>
+        <div class="etiq-item"><strong>Volume</strong><span>Austrians are quieter in public than Americans. Modulate your volume in restaurants.</span></div>
+      </div>
+    </div>
+    <div class="primer-section">
+      <h4>Things That Will Surprise You</h4>
+      <ul class="tip-list">
+        <li><strong>Italian meal structure:</strong> Antipasto → Primo (pasta/risotto) → Secondo (meat/fish) → Dolce. Ordering just pasta is fine — but know it's technically a first course.</li>
+        <li><strong>Nothing open Sunday in Switzerland</strong> — stock up Saturday. This is serious.</li>
+        <li><strong>Water costs money in Italian restaurants</strong> — ask for <em>acqua del rubinetto</em> (tap water) or you'll get bottled and be charged.</li>
+        <li><strong>The scale of history:</strong> The Verona Arena is older than the word 'Italy.' The Kapellbrücke in Lucerne was built when the Aztec Empire was still young. This requires a mental adjustment.</li>
+      </ul>
+    </div>
+    <div class="primer-section">
+      <h4>A Note for Nishka & Elina</h4>
+      <p>You are 14 and 12 — old enough to absorb this trip at a remarkable level if primed well. Before the trip: watch one Mozart opera (The Magic Flute works well for your age). Watch The Sound of Music — it takes on a completely different character when you're standing in the actual locations. Look up one image of the Eiger North Face and read one sentence about why it's famous. These seeds will flower when you're standing there.</p>
+      <p>At Wengen, the mountains will do the work — no preparation needed. At the Verona Arena, the scale will be self-evident. At Salzburg, the fortress view of the city is the moment when everything clicks into place.</p>
+      <div class="quote-block">"Travel makes one modest. You see what a tiny place you occupy in the world." — Gustave Flaubert</div>
+    </div>
+  </div>
+</div>
+
+<!-- QUICK REFERENCE -->
+<div class="primer-part">
+  <div class="pp-header" onclick="togglePrimer(this)">
+    <div><div class="pp-title"><span class="pp-flag">📊</span>Quick Reference — All Destinations</div><div class="pp-sub">Character, key sights, food, and facts at a glance</div></div>
+    <div class="pp-arrow">›</div>
+  </div>
+  <div class="pp-body">
+    <div style="overflow-x:auto;margin-top:.5rem">
+    <table class="qrt">
+      <tr><th>Destination</th><th>Character</th><th>Key Sights</th><th>Must Eat</th></tr>
+      <tr><td><strong>Milan 🇮🇹</strong></td><td>Fashion & finance capital</td><td>Duomo, Galleria, Navigli</td><td>Risotto Milanese, Panzerotti</td></tr>
+      <tr><td><strong>Lake Como 🇮🇹</strong></td><td>Glacial lake, Roman history</td><td>Varenna, Bellagio, ferries</td><td>Lake perch, local wines</td></tr>
+      <tr><td><strong>Lucerne 🇨🇭</strong></td><td>Medieval city, Alpine base</td><td>Chapel Bridge, Mt Rigi, Lake</td><td>Fondue, Rösti, cheese</td></tr>
+      <tr><td><strong>Wengen 🇨🇭</strong></td><td>Car-free Alpine village</td><td>Männlichen, Jungfraujoch, Lauterbrunnen</td><td>Hotel restaurants, Coop</td></tr>
+      <tr><td><strong>Salzburg 🇦🇹</strong></td><td>Mozart, Baroque, Habsburgs</td><td>Fortress, Mirabell, Getreidegasse</td><td>Schnitzel, Strudel, Mozartkugel</td></tr>
+      <tr><td><strong>Verona 🇮🇹</strong></td><td>Roman city, Romeo & Juliet</td><td>Arena, Piazza Erbe, Juliet's House</td><td>Bigoli, Amarone, Aperol Spritz</td></tr>
+    </table>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     ESSENTIALS
+══════════════════════════════════════════════ -->
+<section id="sos">
+<div class="sec-title">Essentials &amp; Emergency</div>
+<div class="ec">
+  <div class="et">Emergency Numbers</div>
+  <div class="ei"><span class="eil">EU Universal (works everywhere)</span><span class="eiv">112</span></div>
+  <div class="ei"><span class="eil">Italy Police</span><span class="eiv">113</span></div>
+  <div class="ei"><span class="eil">Italy Ambulance</span><span class="eiv">118</span></div>
+  <div class="ei"><span class="eil">Switzerland Police</span><span class="eiv">117</span></div>
+  <div class="ei"><span class="eil">Switzerland Ambulance</span><span class="eiv">144</span></div>
+  <div class="ei"><span class="eil">Austria Police</span><span class="eiv">133</span></div>
+  <div class="ei"><span class="eil">Austria Ambulance</span><span class="eiv">144</span></div>
+</div>
+<div class="ec">
+  <div class="et">US Embassies</div>
+  <div class="ei"><span class="eil">US Embassy Rome (Italy)</span><span class="eiv">+39 06 46741</span></div>
+  <div class="ei"><span class="eil">US Embassy Bern (Switzerland)</span><span class="eiv">+41 31 357 7011</span></div>
+  <div class="ei"><span class="eil">US Embassy Vienna (Austria)</span><span class="eiv">+43 1 313 39</span></div>
+</div>
+<div class="ec">
+  <div class="et">Hotel Contacts</div>
+  <div class="ei"><span class="eil">Hotel Turnerwirt (Salzburg)</span><span class="eiv">+43 662 422 080</span></div>
+  <div class="ei"><span class="eil">house poppa — Bellano</span><span class="eiv">Host: Sissi (via Airbnb)</span></div>
+  <div class="ei"><span class="eil">Residenza Catullo — Verona</span><span class="eiv">Self check-in · Get codes ahead</span></div>
+</div>
+<div class="ec">
+  <div class="et">Booking References</div>
+  <div class="ei"><span class="eil">Zürich → Salzburg train</span><span class="eiv" style="font-family:monospace;font-size:11px">0376 6471 3384 3665</span></div>
+  <div class="ei"><span class="eil">Salzburg → Verona train</span><span class="eiv" style="font-family:monospace;font-size:11px">0443 1665 1819 9564</span></div>
+  <div class="ei"><span class="eil">Salzburg Hotel conf.</span><span class="eiv" style="font-family:monospace;font-size:11px">6763148607 · PIN: 0528</span></div>
+  <div class="ei"><span class="eil">Lucerne flat ref.</span><span class="eiv" style="font-family:monospace;font-size:11px">KZV-SLU-000045.1</span></div>
+</div>
+<div class="ec">
+  <div class="et">Air Canada Flights</div>
+  <div class="ei"><span class="eil">AC8648 CLE → YUL</span><span class="eiv">Jun 18 · 14:40</span></div>
+  <div class="ei"><span class="eil">AC894 YUL → MXP</span><span class="eiv">Jun 18 · 20:45</span></div>
+  <div class="ei"><span class="eil">AC895 MXP → YUL</span><span class="eiv">Jun 29 · 12:15</span></div>
+  <div class="ei"><span class="eil">Air Canada Support</span><span class="eiv">1-888-247-2262</span></div>
+</div>
+<div class="ec">
+  <div class="et">Critical Reminders</div>
+  <div class="ei"><span class="eil">Print tickets</span><span class="eiv">A4 white · Both non-refundable trains</span></div>
+  <div class="ei"><span class="eil">Photo ID at border</span><span class="eiv">Switzerland ↔ Austria crossing</span></div>
+  <div class="ei"><span class="eil">Innsbruck connection</span><span class="eiv">Only 26 minutes — move quickly</span></div>
+  <div class="ei"><span class="eil">Malpensa Jun 29</span><span class="eiv">Malpensa Express by 9:30 AM · Terminal 1</span></div>
+  <div class="ei"><span class="eil">Verona codes</span><span class="eiv">Get door codes from host before travel day</span></div>
+  <div class="ei"><span class="eil">Checkout times</span><span class="eiv">Wengen by 10 AM · Verona 10:30 AM · Milan by 9 AM</span></div>
+</div>
+</section>
+
+<script>
+function show(id,btn){
+  document.querySelectorAll('section').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.nb').forEach(b=>b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function td(el){
+  el.classList.toggle('done');
+  el.querySelector('.tck').textContent=el.classList.contains('done')?'✓':'';
+}
+function togglePrimer(hdr){
+  const body=hdr.nextElementSibling;
+  const arrow=hdr.querySelector('.pp-arrow');
+  const open=body.classList.contains('open');
+  body.classList.toggle('open',!open);
+  arrow.classList.toggle('open',!open);
+}
+(function countdown(){
+  var dept=new Date('2026-06-18T14:40:00-04:00');
+  function tick(){
+    var now=new Date();
+    var diff=dept-now;
+    if(diff<=0){document.getElementById('cd-days').closest('.cd-banner').innerHTML='<div style="font-size:.95rem;font-weight:500">✈️ Bon voyage — trip is underway!</div>';return;}
+    document.getElementById('cd-days').textContent=Math.floor(diff/86400000);
+    document.getElementById('cd-hrs').textContent=String(Math.floor((diff%86400000)/3600000)).padStart(2,'0');
+    document.getElementById('cd-min').textContent=String(Math.floor((diff%3600000)/60000)).padStart(2,'0');
+  }
+  tick();setInterval(tick,30000);
+})();
+</script>
+</body>
+</html>
